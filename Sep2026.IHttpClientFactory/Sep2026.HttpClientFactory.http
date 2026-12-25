@@ -1,0 +1,6 @@
+@Sep2026.IHttpClientFactory_HostAddress = http://localhost:5217
+
+GET {{Sep2026.IHttpClientFactory_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
